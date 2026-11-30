@@ -1,4 +1,4 @@
-PHIEU · MAY SOLANA · PHA A · 2026-11-29 17:43 UTC
+PHIEU · MAY SOLANA · PHA A · 2026-11-30 00:02 UTC
 NGUONG DANG CHAY · MAY SOLANA · NAM VE (Bean chot 13/09 — so ve = thu tu chay)
    LOC THO : mc $50,000-$1,500,000 · tong pool >= $40,000 · tuoi >= 48h
    VE 1 da rot nat : gia <= 25% dinh (dinh = CLOSE nen 1h, KHONG lay rau)
@@ -16,158 +16,214 @@ NGUONG DANG CHAY · MAY SOLANA · NAM VE (Bean chot 13/09 — so ve = thu tu cha
    KHONG CO MOC BAN. Qua 1-2-3-4 = DANH SACH THEO DOI, chua phai ung vien.
    ⬜ MOI NGUONG TREN BE TU MAY ROBINHOOD, CHUA CA NAO DO TREN SOLANA.
 
-feed: 140 pool doc duoc · 0 trang loi
-so theo doi: 739 dia chi trong so · nap them 593 pool khong con trending · 0 lo loi
-qua loc tho: 231 (dai san 92 · duoi san 139) · pool qua non (<48h tuoi): 6
-doc duoc nen: 231 · loi goi: 0
-qua VE 1+2+3 (hinh dang gia): 45
+feed: 130 pool doc duoc · 0 trang loi
+so theo doi: 739 dia chi trong so · nap them 595 pool khong con trending · 0 lo loi
+qua loc tho: 232 (dai san 91 · duoi san 141) · pool qua non (<48h tuoi): 2
+doc duoc nen: 232 · loi goi: 0
+qua VE 1+2+3 (hinh dang gia): 62
 
 swordcat  5tCju6YNxHq5zrA6tGndr6F7TK42mpUFmeE31cSFpump  [DAI SAN · nguon trending]
-   VE 1 ✅ da rot nat : gia $0.000506409 = 14.5% dinh  (cua <=25%) · 844h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000511441 = 14.6% dinh  (cua <=25%) · 850h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000873203 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000492021 / day 12h truoc $0.00047406
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 2.5x nen · $2,658 / nen $1,060
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.91x nen · bien do 4h = 0.75x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000497636 / day 12h truoc $0.00047406
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.8x nen · $694 / nen $860
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.28x nen · bien do 4h = 0.36x nen
+
+DOPE  33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump  [DAI SAN · nguon trending]
+   VE 1 ✅ da rot nat : gia $0.000723931 = 16.4% dinh  (cua <=25%) · 866h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.001103506 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000528951 / day 12h truoc $0.00050838
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.5x nen · $491 / nen $978
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 3.20x nen · bien do 4h = 1.59x nen
 
 fone  CTPoyCwkjMvoJwU4xvZZqoD8tiYk6yDchySiN5gGpump  [DAI SAN · nguon trending]
-   VE 1 ✅ da rot nat : gia $0.000656487 = 16.8% dinh  (cua <=25%) · 980h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000679658 = 17.4% dinh  (cua <=25%) · 987h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000974385 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000598783 / day 12h truoc $0.000594758
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 2.9x nen · $1,878 / nen $638
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.55x nen · bien do 4h = 1.10x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000621593 / day 12h truoc $0.000598783
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $1 / nen $1,227
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.05x nen · bien do 4h = 0.99x nen
 
 paws  Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump  [DAI SAN · nguon trending]
-   VE 1 ✅ da rot nat : gia $0.000291792 = 22.4% dinh  (cua <=25%) · 391h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000301605 = 23.2% dinh  (cua <=25%) · 398h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000325526 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000244312 / day 12h truoc $0.000234101
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.7x nen · $2,076 / nen $1,215
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.36x nen · bien do 4h = 2.97x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000256823 / day 12h truoc $0.000244312
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $107 / nen $1,393
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.03x nen · bien do 4h = 1.18x nen
 
-BASKET  3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f  [DAI SAN · nguon trending]
-   VE 1 ✅ da rot nat : gia $0.000197976 = 9.1% dinh  (cua <=25%) · 103h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000544287 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000197976 / day 12h truoc $0.000196916
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.5x nen · $1,774 / nen $3,302
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.19x nen · bien do 4h = 0.33x nen
+PAWS  2x3kudsxqCWdWeZA1vSNr9uKkHUBQG81m5mBGRAPpump  [DUOI SAN — chi ghi so · nguon trending]
+   VE 1 ✅ da rot nat : gia $0.000039354 = 19.2% dinh  (cua <=25%) · 872h tu dinh
+   VE 2 ✅ da nam li  : 23/24 gio nam duoi $0.00005121 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000026473 / day 12h truoc $0.000026013
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.3x nen · $63 / nen $206
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 4.12x nen · bien do 4h = 2.00x nen
 
 Sí  1BYFCLiArGnZA6GHXro8WhGX4n1hWk2mwrxbnMY9emN  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000057596 = 10.4% dinh  (cua <=25%) · 987h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000065824 = 11.9% dinh  (cua <=25%) · 993h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000138733 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000043474 / day 12h truoc $0.000038745
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 5.6x nen · $138 / nen $24
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.48x nen · bien do 4h = 1.36x nen
-
-1  2bCCHQadi4QeHWPKG3w13siCyWWQPgkFtniouTqVpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000100209 = 11.6% dinh  (cua <=25%) · 255h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000215503 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000100209 / day 12h truoc $0.000095358
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.7x nen · $363 / nen $208
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.40x nen · bien do 4h = 0.79x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000052416 / day 12h truoc $0.000038745
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.1x nen · $146 / nen $138
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.05x nen · bien do 4h = 0.94x nen
 
 PODCAT  2fnGKgfwYjqv99ppnKCq5nCLLhRSJAPAhSMVkqjipump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000048271 = 13.0% dinh  (cua <=25%) · 282h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000044921 = 12.1% dinh  (cua <=25%) · 289h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000092569 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000047439 / day 12h truoc $0.000037685
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.8x nen · $243 / nen $319
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.57x nen · bien do 4h = 0.68x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000044921 / day 12h truoc $0.000037685
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $1 / nen $333
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.29x nen · bien do 4h = 0.87x nen
 
 maxxing  32CdQdBUxbCsLy5AUHWmyidfwhgGUr9N573NBUrDpump  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.00019302 = 24.7% dinh  (cua <=25%) · 693h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000185735 = 23.8% dinh  (cua <=25%) · 699h tu dinh
    VE 2 ✅ da nam li  : 20/24 gio nam duoi $0.000195347 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.00017357 / day 12h truoc $0.000170556
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 7.9x nen · $1,433 / nen $182
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 40.95x nen · bien do 4h = 4.19x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000183711 / day 12h truoc $0.00017357
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.9x nen · $144 / nen $152
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.01x nen · bien do 4h = 1.69x nen
 
 elchef  3VkUe5T9uAuU6EqmEMqQcuTRqEcqU86NAfwbFZKxpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000025601 = 8.7% dinh  (cua <=25%) · 323h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000023071 = 7.9% dinh  (cua <=25%) · 327h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000073302 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000024344 / day 12h truoc $0.000022404
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 35.0x nen · $186 / nen $5
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.72x nen · bien do 4h = 0.74x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000023071 / day 12h truoc $0.000022404
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 23.1x nen · $203 / nen $8
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.20x nen · bien do 4h = 2.03x nen
 
 ALLINU  4MMQY9bwkxxTtsK3W227Q5ABT6yFY8Pmn9Ze7wmAXKY8  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000816121 = 15.2% dinh  (cua <=25%) · 994h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.00134418 (cua >=20)
+   VE 1 ✅ da rot nat : gia $0.00087797 = 16.7% dinh  (cua <=25%) · 993h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.001312189 (cua >=20)
    VE 3 ✅ het tao day: day 12h sau $0.000803232 / day 12h truoc $0.000783405
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $20 / nen $190
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.28x nen · bien do 4h = 0.71x nen
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.5x nen · $173 / nen $383
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.10x nen · bien do 4h = 0.89x nen
 
 Groklet  4qH8A5GxvRMZgpRFjXASc6U9HAoEzKeUqxY2dPB7pump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000078179 = 22.5% dinh  (cua <=25%) · 954h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000076892 = 22.1% dinh  (cua <=25%) · 960h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000086876 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000069681 / day 12h truoc $0.000069407
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $0 / nen $12
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.87x nen · bien do 4h = 0.54x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000074432 / day 12h truoc $0.000069407
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.7x nen · $18 / nen $10
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.25x nen · bien do 4h = 1.23x nen
+
+HUNG  4xgqefa5WcdHWKXzqvM9MRJqWYGaHVEUnpUL4Vq5pump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000034887 = 3.7% dinh  (cua <=25%) · 416h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000235537 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000033146 / day 12h truoc $0.00003286
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.6x nen · $68 / nen $108
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.11x nen · bien do 4h = 0.28x nen
 
 Gato  55A3VxMBfzw6uSe64zms5iMPw9k6kx9WzzusbCU6pump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000024877 = 5.6% dinh  (cua <=25%) · 990h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000023991 = 5.4% dinh  (cua <=25%) · 996h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000111715 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000023955 / day 12h truoc $0.000022265
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $0 / nen $38
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.06x nen · bien do 4h = 0.36x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000023618 / day 12h truoc $0.000022302
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $6 / nen $47
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.47x nen · bien do 4h = 0.71x nen
+
+slopcannon  55Vr2VpSwxsDkB6uGGHAvRv86K6zax2Zb4TT8ivwDEzW  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000028656 = 11.0% dinh  (cua <=25%) · 988h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000065413 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000025103 / day 12h truoc $0.000020578
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 3.7x nen · $409 / nen $109
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.73x nen · bien do 4h = 0.97x nen
 
 ClapCat  5BjfgmtfqvNpAWx1CnZynoWLWNMnrwHLhTFzQ81vkEc8  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000043146 = 15.1% dinh  (cua <=25%) · 433h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000047192 = 16.5% dinh  (cua <=25%) · 439h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000071319 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000038901 / day 12h truoc $0.00003663
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $0 / nen $146
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.57x nen · bien do 4h = 0.56x nen
+   VE 3 ✅ het tao day: day 12h sau $0.00003979 / day 12h truoc $0.000038901
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.2x nen · $29 / nen $144
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.92x nen · bien do 4h = 2.49x nen
+
+KARDASHEV  5wW9mhbwq1HTFh341iimpmrqBB4mfxdXiYhdYBL7hUnp  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000032694 = 20.2% dinh  (cua <=25%) · 956h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000040547 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000031487 / day 12h truoc $0.00003143
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 3.7x nen · $108 / nen $29
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.61x nen · bien do 4h = 1.73x nen
+
+ABU  6hTLdzZaaCjmqtn7RtaEMQsCbXT5Pg8q76tRViEGpump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000050626 = 15.9% dinh  (cua <=25%) · 900h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000079507 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000046225 / day 12h truoc $0.000044185
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 30.6x nen · $153 / nen $5
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.84x nen · bien do 4h = 2.71x nen
+
+HYPERCAT  7Qy2cXpdj4Fu2DUPVWdN3oogM3JSwLUV2LZaKVgVcPZh  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000034633 = 3.1% dinh  (cua <=25%) · 452h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.00028299 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000030164 / day 12h truoc $0.000029275
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 3.9x nen · $31 / nen $8
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.55x nen · bien do 4h = 2.57x nen
+
+SHINJUKU  7TKRV4SneC6xLRaAt21a6d1kheAzXHGKP9WDzri9aD2e  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000095686 = 19.2% dinh  (cua <=25%) · 843h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000124636 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000095447 / day 12h truoc $0.000094714
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 18.6x nen · $354 / nen $19
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.22x nen · bien do 4h = 1.16x nen
+
+xHYPE  7ga6rtE9qSb3wdEiDCpTu2kHqoGVfT52jD8ign1rYTvx  [DAI SAN · nguon so]
+   VE 1 ✅ da rot nat : gia $0.652132835 = 23.4% dinh  (cua <=25%) · 970h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.696667953 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.603009835 / day 12h truoc $0.550855814
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.4x nen · $594 / nen $438
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 8.02x nen · bien do 4h = 1.77x nen
 
 CURVE  7ioeSgzfSKHMnpgfPpgRFsekMBGiu9oi6t6GeqYtNbbh  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000071776 = 18.3% dinh  (cua <=25%) · 583h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000098055 (cua >=20)
+   VE 1 ✅ da rot nat : gia $0.000071776 = 18.8% dinh  (cua <=25%) · 552h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000095492 (cua >=20)
    VE 3 ✅ het tao day: day 12h sau $0.000066825 / day 12h truoc $0.00006631
    KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 130.2x nen · $1,145 / nen $8
    LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 12.12x nen · bien do 4h = 1.00x nen
 
+Snoopy  7mEhH5gsuwPeBC9n9C2XQJdXinWhKGfNhrt4r8db47Cn  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000067657 = 5.9% dinh  (cua <=25%) · 368h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.00028856 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.00005296 / day 12h truoc $0.000052589
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.6x nen · $423 / nen $258
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.29x nen · bien do 4h = 0.92x nen
+
+JubJub  7tFbGa9wt4Q4yxNAdaDcTKahv4WPrJtXh6ty7gjWyKx3  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000023409 = 4.5% dinh  (cua <=25%) · 680h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000130083 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000022221 / day 12h truoc $0.00002208
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.8x nen · $21 / nen $11
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.32x nen · bien do 4h = 0.38x nen
+
 José  87CQtouHSb6YCXaPZ1pp8jD56VudRMXBVqU3oDMD1UJT  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000023633 = 1.6% dinh  (cua <=25%) · 507h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000025543 = 1.7% dinh  (cua <=25%) · 512h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.00037379 (cua >=20)
    VE 3 ✅ het tao day: day 12h sau $0.000023277 / day 12h truoc $0.000023211
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.9x nen · $27 / nen $29
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.38x nen · bien do 4h = 0.37x nen
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $2 / nen $29
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.00x nen · bien do 4h = 1.54x nen
 
 moin  8DXqVUopcdviLvujTcpwEqkKzB43Arp6E1axzsEE5Btq  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000033884 = 14.5% dinh  (cua <=25%) · 956h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000038909 = 16.7% dinh  (cua <=25%) · 962h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000058407 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000031396 / day 12h truoc $0.000027018
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 56.6x nen · $173 / nen $3
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 8.19x nen · bien do 4h = 2.05x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000031666 / day 12h truoc $0.000031396
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 66.8x nen · $204 / nen $3
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 7.74x nen · bien do 4h = 3.15x nen
 
-SAAR  8H5yfL1GoDETLDaLYZzrgQuZs37eiKJjdfP21b6ypump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000050486 = 9.4% dinh  (cua <=25%) · 916h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000133683 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000048557 / day 12h truoc $0.000047901
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $0 / nen $44
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 4.08x nen · bien do 4h = 2.89x nen
+WEALTH  8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000059988 = 5.2% dinh  (cua <=25%) · 479h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000286868 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000053773 / day 12h truoc $0.000052046
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $8 / nen $99
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.04x nen · bien do 4h = 0.39x nen
 
-NETWORK  8THZ69JP2ErZuHVj4G5rcwkFfsQafp5mQsaoQReApump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000068026 = 19.9% dinh  (cua <=25%) · 534h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000085408 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000065062 / day 12h truoc $0.000058792
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.7x nen · $95 / nen $57
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.38x nen · bien do 4h = 0.51x nen
-
-simulator  8hnMfF4XL717GVwzDmvqjJvULozKW6w7BhHFABjvHje4  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000189876 = 11.0% dinh  (cua <=25%) · 994h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000430334 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000189841 / day 12h truoc $0.000176913
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.8x nen · $450 / nen $533
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.98x nen · bien do 4h = 0.86x nen
+CALI  8k4sBtEeK4pf26noKqApv8NBTnuSJcbdwpKYknk5PbAA  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000071974 = 21.9% dinh  (cua <=25%) · 923h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000082001 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000070802 / day 12h truoc $0.00006959
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $0 / nen $18
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.85x nen · bien do 4h = 0.97x nen
 
 SI  9aqmJjCnnMQv42TXLk921ceUkN35nea2QP969n1caqjj  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000174957 = 20.8% dinh  (cua <=25%) · 787h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000159331 = 19.0% dinh  (cua <=25%) · 794h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.0002101 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000161755 / day 12h truoc $0.000145606
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 6.1x nen · $1,273 / nen $208
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 3.90x nen · bien do 4h = 1.96x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000158513 / day 12h truoc $0.000158021
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.3x nen · $268 / nen $208
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.34x nen · bien do 4h = 0.68x nen
 
-ELON  B2GESkSErPjuCq6n4LcaJP5v2z1kJnw3xHVZnop2sZx  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.00002999 = 0.9% dinh  (cua <=25%) · 966h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000866772 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000022241 / day 12h truoc $0.000020828
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 5.1x nen · $1,200 / nen $235
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 4.34x nen · bien do 4h = 5.00x nen
+Pepper  9g4Pib6AM3oVdP9YA7ZcssAXAuhoUzkjR8w27doYpump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000050466 = 7.7% dinh  (cua <=25%) · 893h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000164874 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000049677 / day 12h truoc $0.000047181
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $0 / nen $68
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.30x nen · bien do 4h = 0.98x nen
 
 XBT  BLLieANeMifThH5gBeKRaNixYJPkf7fuM13VZfJ5STNK  [DUOI SAN — chi ghi so · nguon so]
    VE 1 ✅ da rot nat : gia $0.000020597 = 7.3% dinh  (cua <=25%) · 581h tu dinh
@@ -176,54 +232,89 @@ XBT  BLLieANeMifThH5gBeKRaNixYJPkf7fuM13VZfJ5STNK  [DUOI SAN — chi ghi so · n
    KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.3x nen · $7 / nen $25
    LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.27x nen · bien do 4h = 0.44x nen
 
+Leonida  BWJfBNeXpapG7uoqByp5KSwWgCQba8QcDmA2DQiEpump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000019729 = 2.5% dinh  (cua <=25%) · 381h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000197396 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000015791 / day 12h truoc $0.000013242
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 14.1x nen · $232 / nen $16
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 3.25x nen · bien do 4h = 2.40x nen
+
+CRAWL  BXoHJddsWJLHtAopeiSbKUSELsu8hSFMs8baGMDkpump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000026575 = 1.0% dinh  (cua <=25%) · 955h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000641973 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000016105 / day 12h truoc $0.00001573
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $0 / nen $6
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 39.75x nen · bien do 4h = 21.52x nen
+
+SAPLING  BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W  [DAI SAN · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000692593 = 13.5% dinh  (cua <=25%) · 736h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.001278806 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000664265 / day 12h truoc $0.000641042
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $43 / nen $770
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.07x nen · bien do 4h = 1.08x nen
+
+texcat  BdXfLfcbDE8YvpbvvmmGTduqcDesaQVUm5xLxgUc2S5t  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.00003532 = 6.1% dinh  (cua <=25%) · 956h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000144049 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000034938 / day 12h truoc $0.0000339
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.3x nen · $1 / nen $5
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.07x nen · bien do 4h = 0.78x nen
+
 REMUS  CA8q2mkYWZnUNqYmf6pxyxAPZsmSe2EG9P7hHMW5pump  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000435647 = 22.1% dinh  (cua <=25%) · 814h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000346262 = 17.6% dinh  (cua <=25%) · 820h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000492717 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000322397 / day 12h truoc $0.000292577
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.6x nen · $366 / nen $631
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 3.43x nen · bien do 4h = 2.37x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000339693 / day 12h truoc $0.000306699
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.5x nen · $315 / nen $690
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.20x nen · bien do 4h = 1.12x nen
 
 BACKERS  CBLx6CRcCTtbmgTdxpqnF2dP1MpWbMUjngtNbFTApump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000069061 = 9.6% dinh  (cua <=25%) · 710h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000069346 = 9.7% dinh  (cua <=25%) · 715h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000179146 (cua >=20)
    VE 3 ✅ het tao day: day 12h sau $0.000064805 / day 12h truoc $0.000063309
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 6.1x nen · $10 / nen $1
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.44x nen · bien do 4h = 1.47x nen
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 10.6x nen · $19 / nen $1
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.72x nen · bien do 4h = 0.50x nen
 
-biketyson  CbyTNf7UPzvewHh4Zp6umogM2RWahhmGRJWLJnPwpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000093276 = 11.0% dinh  (cua <=25%) · 961h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000211865 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000088991 / day 12h truoc $0.000087384
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.9x nen · $4 / nen $5
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.88x nen · bien do 4h = 0.90x nen
+e  CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU  [DAI SAN · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000183582 = 20.8% dinh  (cua <=25%) · 982h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000221018 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000170044 / day 12h truoc $0.000164044
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $8 / nen $191
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.61x nen · bien do 4h = 0.78x nen
 
 EKOS  CwubepDFJndzSKFmAMAm9u8Xx3PrizAwSq8hcGimpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000113063 = 14.9% dinh  (cua <=25%) · 771h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000103871 = 13.7% dinh  (cua <=25%) · 776h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000190068 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000097854 / day 12h truoc $0.000092462
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $26 / nen $213
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.26x nen · bien do 4h = 1.71x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000101704 / day 12h truoc $0.000096924
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.2x nen · $40 / nen $167
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.43x nen · bien do 4h = 1.25x nen
+
+Pokémon  D42TjMjz5H7toPu5md5KBXreZkCSdZMEfLQwmBhJXvb1  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000106623 = 4.1% dinh  (cua <=25%) · 906h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000647509 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000104876 / day 12h truoc $0.000102172
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.8x nen · $63 / nen $81
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.33x nen · bien do 4h = 1.52x nen
 
 CAKE  DAemPFNc3RtibBDKkUA4eL2Ns11q9VRdbpptmqm8DGqN  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000034261 = 10.6% dinh  (cua <=25%) · 369h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000033247 = 10.3% dinh  (cua <=25%) · 371h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000080545 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000033888 / day 12h truoc $0.000031234
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 13.4x nen · $79 / nen $5
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.79x nen · bien do 4h = 0.64x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000033014 / day 12h truoc $0.000031234
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 4.4x nen · $53 / nen $12
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.46x nen · bien do 4h = 0.76x nen
 
 BABYCATE  DDVUsN8sDFxbaX6gNBoD44kjZhFETWJnwAn4EX1dpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000063545 = 12.5% dinh  (cua <=25%) · 963h tu dinh
+   VE 1 ✅ da rot nat : gia $0.00005918 = 11.6% dinh  (cua <=25%) · 969h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000127091 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000060465 / day 12h truoc $0.00005033
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.4x nen · $3 / nen $7
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.08x nen · bien do 4h = 0.58x nen
+   VE 3 ✅ het tao day: day 12h sau $0.00005748 / day 12h truoc $0.00005033
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $0 / nen $7
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.81x nen · bien do 4h = 0.90x nen
 
 AMD  DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000140684 = 5.5% dinh  (cua <=25%) · 615h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000147694 = 5.8% dinh  (cua <=25%) · 621h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000633984 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000130302 / day 12h truoc $0.000129409
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $0 / nen $250
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.72x nen · bien do 4h = 1.78x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000137933 / day 12h truoc $0.000129409
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $38 / nen $286
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.20x nen · bien do 4h = 1.30x nen
 
 HYDRA  DJSpZY2iYin95TMJG8rahRWYKy18TaGTcmVHnDea8S7K  [DUOI SAN — chi ghi so · nguon so]
    VE 1 ✅ da rot nat : gia $0.000031991 = 5.4% dinh  (cua <=25%) · 925h tu dinh
@@ -232,6 +323,27 @@ HYDRA  DJSpZY2iYin95TMJG8rahRWYKy18TaGTcmVHnDea8S7K  [DUOI SAN — chi ghi so ·
    KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.1x nen · $0 / nen $0
    LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.88x nen · bien do 4h = 1.49x nen
 
+DacityCoin  DKYcjobF7HPtL9RyQBRdeRQ2iWvizpfbgWwPWNXdpump  [DAI SAN · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000110855 = 1.3% dinh  (cua <=25%) · 430h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.002071999 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000109319 / day 12h truoc $0.000107718
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.3x nen · $589 / nen $453
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.35x nen · bien do 4h = 0.86x nen
+
+4CHAN  DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000026325 = 2.6% dinh  (cua <=25%) · 117h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000256135 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000018157 / day 12h truoc $0.000017055
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 2.4x nen · $2,090 / nen $876
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.27x nen · bien do 4h = 0.72x nen
+
+HIGGS  DoVAVzViX8Bjy3r15nwikSaSbzE6dV4ovd28aWpJpump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000027951 = 4.6% dinh  (cua <=25%) · 999h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000151802 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000027664 / day 12h truoc $0.000027064
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.2x nen · $10 / nen $8
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.29x nen · bien do 4h = 1.01x nen
+
 cc  E3i7sTY5QYEBh3itepnomZQt7Eh5kzmHFk1vkm2pump  [DUOI SAN — chi ghi so · nguon so]
    VE 1 ✅ da rot nat : gia $0.000025453 = 5.9% dinh  (cua <=25%) · 439h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000108066 (cua >=20)
@@ -239,89 +351,96 @@ cc  E3i7sTY5QYEBh3itepnomZQt7Eh5kzmHFk1vkm2pump  [DUOI SAN — chi ghi so · ngu
    KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 97.1x nen · $126 / nen $1
    LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 3.93x nen · bien do 4h = 0.54x nen
 
-HeeHaw  EEpng77ZPn9FbgbT4xsRjwuxNCcMBYq3HTwEscyTpump  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000140954 = 24.6% dinh  (cua <=25%) · 927h tu dinh
-   VE 2 ✅ da nam li  : 22/24 gio nam duoi $0.000143039 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000135462 / day 12h truoc $0.000129555
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $6 / nen $118
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.02x nen · bien do 4h = 0.91x nen
+SQUIRE  EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA  [DAI SAN · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000214749 = 16.6% dinh  (cua <=25%) · 999h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000324242 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000213792 / day 12h truoc $0.000208372
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 15.5x nen · $21 / nen $1
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.13x nen · bien do 4h = 1.41x nen
+
+GTA 6 Coin  EaxAUcXxNnVwcqm2BBocbows7D1XVY2Q63V38NEypump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.00006775 = 4.2% dinh  (cua <=25%) · 666h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.0004074 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000065674 / day 12h truoc $0.000064557
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 2.6x nen · $38 / nen $15
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.04x nen · bien do 4h = 1.63x nen
 
 Imagine  EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000090603 = 18.0% dinh  (cua <=25%) · 878h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000094197 = 18.7% dinh  (cua <=25%) · 884h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000125852 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000080158 / day 12h truoc $0.000077793
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $26 / nen $238
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.21x nen · bien do 4h = 1.57x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000088862 / day 12h truoc $0.000077793
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $0 / nen $176
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.07x nen · bien do 4h = 0.59x nen
 
 MADE  EpXtn6xGoZ4Y45vRjiDUHSCGbBoJD5FaEqZbF98YswH1  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000165091 = 11.6% dinh  (cua <=25%) · 995h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000159687 = 11.2% dinh  (cua <=25%) · 999h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000356334 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000147598 / day 12h truoc $0.000145371
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 2.2x nen · $185 / nen $83
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.90x nen · bien do 4h = 0.90x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000147598 / day 12h truoc $0.0001459
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 2.7x nen · $206 / nen $75
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.31x nen · bien do 4h = 0.91x nen
 
-███  EwX2T1p2PmgTsSq2Bi6XtQYxPC5krR4P2fxPfN4Qpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000056456 = 3.4% dinh  (cua <=25%) · 813h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000410053 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000053515 / day 12h truoc $0.000053062
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.4x nen · $25 / nen $71
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.23x nen · bien do 4h = 0.41x nen
+Kurumi  Ew8KqgSitYucieR5KnSAL2SUFspcwA8AgSuZ5xWspump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000066752 = 6.0% dinh  (cua <=25%) · 974h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000278838 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000064775 / day 12h truoc $0.000064589
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 6.5x nen · $28 / nen $4
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.66x nen · bien do 4h = 1.41x nen
 
-Anakin  ExxzYBTt3jwU5MUxuw2F4toYbTLdFwThSjyaCn6Xpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000036522 = 1.0% dinh  (cua <=25%) · 665h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000940874 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000033796 / day 12h truoc $0.000028769
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 11.6x nen · $123 / nen $10
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.34x nen · bien do 4h = 1.38x nen
+CJ  F4vEFNoH9H2oLYRabaQQ2Z6jAAi2AhRVdTdVH6Nn2J1q  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000023477 = 6.3% dinh  (cua <=25%) · 356h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000092854 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000023148 / day 12h truoc $0.000022155
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.1x nen · $8 / nen $57
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.74x nen · bien do 4h = 0.97x nen
 
-LUKE  Ez7eEs53hQiXgCGmcbhdX5i1jgg2gC3F6MoeosuVpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000025363 = 1.9% dinh  (cua <=25%) · 880h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000340262 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000025293 / day 12h truoc $0.000024073
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 2.2x nen · $74 / nen $34
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.21x nen · bien do 4h = 0.50x nen
-
-SARKA  FU36e3gRF3oJUgef7Xn18JPUQRuN548S8PhL65rECaYV  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000021023 = 8.3% dinh  (cua <=25%) · 950h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000063289 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000020713 / day 12h truoc $0.00001993
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.2x nen · $1 / nen $10
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.08x nen · bien do 4h = 0.36x nen
-
-LinkedInu  FvhorDts9M8uJekzs3pBcYUPUjWtCTrGLhdv3ADHyeRY  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000023006 = 8.7% dinh  (cua <=25%) · 868h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.00006631 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000022749 / day 12h truoc $0.000021071
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 3.9x nen · $116 / nen $29
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.45x nen · bien do 4h = 0.27x nen
+FOOD  FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000037692 = 1.8% dinh  (cua <=25%) · 404h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000523035 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000037302 / day 12h truoc $0.000036421
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.2x nen · $36 / nen $178
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.11x nen · bien do 4h = 0.32x nen
 
 TANG  GKboyzRdB93iEpfr6Gjs8A2wXe7Tp4kVD5WwkNfepump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000132557 = 12.3% dinh  (cua <=25%) · 942h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000127826 = 11.9% dinh  (cua <=25%) · 947h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000269361 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000113985 / day 12h truoc $0.000105076
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.5x nen · $153 / nen $101
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.74x nen · bien do 4h = 1.16x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000115273 / day 12h truoc $0.00011148
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $3 / nen $90
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.19x nen · bien do 4h = 0.50x nen
+
+MASKCAT  GZw7LxHtQKSQ1YsGnpNH7SovnBF8X6poYgavHwrmRekp  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000069806 = 11.5% dinh  (cua <=25%) · 945h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000151514 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000058649 / day 12h truoc $0.000053569
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 3.9x nen · $30 / nen $7
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.42x nen · bien do 4h = 1.18x nen
 
 SENSE  GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun  [DAI SAN · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000295278 = 22.4% dinh  (cua <=25%) · 723h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000286235 = 21.7% dinh  (cua <=25%) · 729h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000330185 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000180208 / day 12h truoc $0.00017922
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 2.7x nen · $237 / nen $88
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 20.05x nen · bien do 4h = 8.87x nen
+   VE 3 ✅ het tao day: day 12h sau $0.0002072 / day 12h truoc $0.00017922
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.3x nen · $39 / nen $115
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.30x nen · bien do 4h = 1.16x nen
 
-Lucia  HsZXb9rppRQarZHHCvuLkKP7sAKPMCwrarf5KTTcpump  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000027125 = 2.0% dinh  (cua <=25%) · 313h tu dinh
-   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000331083 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000024993 / day 12h truoc $0.00002398
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.3x nen · $13 / nen $43
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.07x nen · bien do 4h = 2.22x nen
+LMAO!  H74CYmXgMkYHYuSRsZt6RJb4NYp2u72Vw8BS5huApump  [DAI SAN · nguon so]
+   VE 1 ✅ da rot nat : gia $0.000496987 = 14.8% dinh  (cua <=25%) · 822h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000838102 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.00048546 / day 12h truoc $0.000473429
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.2x nen · $390 / nen $336
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 2.15x nen · bien do 4h = 1.54x nen
+
+PANGEA  JAFqCQSpy5YinrsmixWSMaD7jTn4MytJRkyWvYPnY6ea  [DUOI SAN — chi ghi so · nguon so]
+   VE 1 ✅ da rot nat : gia $0.00011526 = 4.1% dinh  (cua <=25%) · 832h tu dinh
+   VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.00070775 (cua >=20)
+   VE 3 ✅ het tao day: day 12h sau $0.000105622 / day 12h truoc $0.000100154
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 1.5x nen · $295 / nen $198
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 1.19x nen · bien do 4h = 1.77x nen
 
 MAMESUKE  SCGBBnSwnekytGFHgyeHHxPMiN7xDxsWFGg9JgFSTNK  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000038477 = 1.7% dinh  (cua <=25%) · 628h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000038011 = 1.7% dinh  (cua <=25%) · 634h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000567566 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000035499 / day 12h truoc $0.000034497
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.0x nen · $1 / nen $39
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.14x nen · bien do 4h = 0.13x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000037936 / day 12h truoc $0.000035499
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.3x nen · $8 / nen $27
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.94x nen · bien do 4h = 1.41x nen
 
 SHARTCOIN  UpBBfyC75u3kxDGWmmmW2yauk9YY3CqZhdt1KUDkids  [DAI SAN · nguon so]
    VE 1 ✅ da rot nat : gia $0.000068932 = 13.9% dinh  (cua <=25%) · 495h tu dinh
@@ -331,30 +450,29 @@ SHARTCOIN  UpBBfyC75u3kxDGWmmmW2yauk9YY3CqZhdt1KUDkids  [DAI SAN · nguon so]
    LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.22x nen · bien do 4h = 1.24x nen
 
 LARPCHECK  t9bnCGiZVUYsRKvx4d5dPcoDCSyuBM9C33ZNGNULARP  [DUOI SAN — chi ghi so · nguon so]
-   VE 1 ✅ da rot nat : gia $0.000078458 = 6.0% dinh  (cua <=25%) · 972h tu dinh
+   VE 1 ✅ da rot nat : gia $0.000073024 = 5.5% dinh  (cua <=25%) · 978h tu dinh
    VE 2 ✅ da nam li  : 24/24 gio nam duoi $0.000329464 (cua >=20)
-   VE 3 ✅ het tao day: day 12h sau $0.000071256 / day 12h truoc $0.000069575
-   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 0.2x nen · $49 / nen $278
-   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.46x nen · bien do 4h = 0.41x nen
+   VE 3 ✅ het tao day: day 12h sau $0.000073024 / day 12h truoc $0.000071256
+   KHOI LUONG (mo ta, KHONG phai cua chan): 1h = 5.1x nen · $562 / nen $110
+   LO XO (v4, mo ta, KHONG phai cua chan): khoi luong 4h = 0.81x nen · bien do 4h = 0.95x nen
 
----- PHA A XONG [341 cu · 3483 giay] ----
-CAN RUGCHECK cho 45 mint (Claude lay bang Chrome, luu vao rc.json):
+---- PHA A XONG [342 cu · 3518 giay] ----
+CAN RUGCHECK cho 62 mint (Claude lay bang Chrome, luu vao rc.json):
    5tCju6YNxHq5zrA6tGndr6F7TK42mpUFmeE31cSFpump
+   33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump
    CTPoyCwkjMvoJwU4xvZZqoD8tiYk6yDchySiN5gGpump
    Fp4JkqEcKYKBKhb9iMu9NSDeo71HWgq2q9QtXaaKpump
-   3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f
+   2x3kudsxqCWdWeZA1vSNr9uKkHUBQG81m5mBGRAPpump
    1BYFCLiArGnZA6GHXro8WhGX4n1hWk2mwrxbnMY9emN
-   2bCCHQadi4QeHWPKG3w13siCyWWQPgkFtniouTqVpump
    2fnGKgfwYjqv99ppnKCq5nCLLhRSJAPAhSMVkqjipump
    32CdQdBUxbCsLy5AUHWmyidfwhgGUr9N573NBUrDpump
    3VkUe5T9uAuU6EqmEMqQcuTRqEcqU86NAfwbFZKxpump
    4MMQY9bwkxxTtsK3W227Q5ABT6yFY8Pmn9Ze7wmAXKY8
    4qH8A5GxvRMZgpRFjXASc6U9HAoEzKeUqxY2dPB7pump
+   4xgqefa5WcdHWKXzqvM9MRJqWYGaHVEUnpUL4Vq5pump
    55A3VxMBfzw6uSe64zms5iMPw9k6kx9WzzusbCU6pump
+   55Vr2VpSwxsDkB6uGGHAvRv86K6zax2Zb4TT8ivwDEzW
    5BjfgmtfqvNpAWx1CnZynoWLWNMnrwHLhTFzQ81vkEc8
-   7ioeSgzfSKHMnpgfPpgRFsekMBGiu9oi6t6GeqYtNbbh
-   87CQtouHSb6YCXaPZ1pp8jD56VudRMXBVqU3oDMD1UJT
-   8DXqVUopcdviLvujTcpwEqkKzB43Arp6E1axzsEE5Btq
-   8H5yfL1GoDETLDaLYZzrgQuZs37eiKJjdfP21b6ypump
-   8THZ69JP2ErZuHVj4G5rcwkFfsQafp5mQsaoQReApump
-   8hnMfF4XL717GVwzDmvqjJvULozKW6w7BhHFABjvHje4
+   5wW9mhbwq1HTFh341iimpmrqBB4mfxdXiYhdYBL7hUnp
+   6hTLdzZaaCjmqtn7RtaEMQsCbXT5Pg8q76tRViEGpump
+   7Qy2cXpdj4Fu2DUPVWdN3oogM3JSwLUV2LZaKVgVcPZh
